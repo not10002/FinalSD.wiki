@@ -11,3 +11,6 @@
 
 ## 3. Registrant Information Page
 >เป็นหน้าที่เอาไว้สำหรับกรอกรายละเอียดข้อมูลของผู้ลงทะเบียนรับวัคซีน 
+
+## Acceptance task
+acceptance test
